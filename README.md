@@ -101,6 +101,8 @@ Slots are `morning`, `after_breakfast`, `after_lunch` and `after_dinner`.
 
 ## Screenshots
 
+**[Watch the demo walkthrough video (docs/demo.mp4)](docs/demo.mp4)**
+
 | | |
 |---|---|
 | ![Login](docs/screenshots/login.png) | ![Validation error](docs/screenshots/validation-error.png) |
