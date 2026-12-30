@@ -22,7 +22,7 @@ docker compose up -d --build --wait
 docker compose exec app node scripts/seed.js
 ```
 
-Open http://localhost:4000 and log in with `demo@sweety.test` / `demo1234`. Stop it with `docker compose down`; your data is kept.
+Open http://localhost:4000 and log in with `demo@gmail.com` / `demo123`. Stop it with `docker compose down`; your data is kept.
 
 ## Setup for development
 
@@ -62,7 +62,7 @@ npm run db:setup
 npm run db:seed
 ```
 
-Demo login: `demo@sweety.test` / `demo1234`
+Demo login: `demo@gmail.com` / `demo123`
 
 ### 4. Run
 

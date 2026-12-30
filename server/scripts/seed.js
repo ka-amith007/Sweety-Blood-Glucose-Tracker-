@@ -5,7 +5,7 @@ import { BCRYPT_ROUNDS } from '../src/auth.js';
 import { createTables, pool } from '../src/db.js';
 import { today } from '../src/validation.js';
 
-const DEMO = { name: 'Demo Patient', email: 'demo@sweety.test', password: 'demo1234' };
+const DEMO = { name: 'Demo Patient', email: 'demo@gmail.com', password: 'demo123' };
 const DAYS = 62;
 const TYPICAL = { morning: 105, after_breakfast: 150, after_lunch: 160, after_dinner: 145 };
 
